@@ -1,0 +1,8 @@
+{
+  "name": "Anayaa Homes Pvt Ltd",
+  "description": "Trusted real estate partner in Lahore offering 3 & 5 Marla double-storey houses, fully furnished residences, cash and installment plans, and prime plots in Omega Residencia, Al Rehman Garden Phase 2, and Al Jalil Garden.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
